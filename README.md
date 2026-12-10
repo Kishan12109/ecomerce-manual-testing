@@ -109,6 +109,7 @@ Future Enhancements
 |---|---|
 | API Automation Execution Report | [View Report](api-automation-execution-report.md) |
 | Postman Collection | [View Collection](YOUR_EXPORTED_JSON_FILENAME.json) |
+| API Defect Report | [View Report](api-defect-report.md) |
 
 ### Automation Highlights
 - 13 automated request configurations
@@ -136,7 +137,7 @@ API Testing & Automation
 - Positive, negative and authentication scenarios covered.
 - Postman collection exported and committed to GitHub.
 - Collection variables used for authentication token handling.
-
+- Identified and documented 4 API input validation gaps.
 Tools and Technologies
 
 - Postman Web
