@@ -48,6 +48,7 @@ Document| Description
 "RTM" (requirement-traceability-matrix.md)| Requirement-to-test-case mapping
 "Test Summary Report" (test-summary-report.md)| Overall testing outcome and conclusion
 
+
 Testing Activities
 
 - Requirement analysis
@@ -111,6 +112,7 @@ Future Enhancements
 | Postman Collection | [View Collection](YOUR_EXPORTED_JSON_FILENAME.json) |
 | API Defect Report | [View Report](api-defect-report.md) |
 | Test Data and Environment Documentation | [View Document](test-data-and-environment.md) |
+| QA Project Closure Report | [View Report](qa-project-closure-report.md) |
 
 ### Automation Highlights
 - 13 automated request configurations
