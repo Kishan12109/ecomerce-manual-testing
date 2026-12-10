@@ -1,61 +1,98 @@
+eCommerce Manual Testing Project – SauceDemo
 
-# eCommerce Website - Manual Testing Project
+Project Overview
 
-## Project Overview
-This project demonstrates an end-to-end manual testing approach for a demo eCommerce web application. It covers test planning, scenario identification, test case design, execution, defect reporting and regression testing.
+This project demonstrates end-to-end manual functional testing of an eCommerce web application using SauceDemo.
 
-## Application Under Test
-- Application: SauceDemo (Swag Labs)
+The objective is to validate critical eCommerce workflows, identify functional issues, prepare detailed test documentation, and report test execution results.
+
+Application Under Test
+
+- Application: SauceDemo
 - URL: https://www.saucedemo.com/
-- Application Type: Web-based eCommerce
-- Testing Approach: Black-box manual testing
+- Testing Type: Manual Functional Testing
+- Test Environment: Web Browser
+- Test User: standard_user
 
-## Project Objectives
-- Validate critical eCommerce user journeys.
-- Identify functional and UI defects.
-- Verify cart and checkout calculations.
-- Validate positive, negative and boundary scenarios.
-- Prepare structured QA documentation.
+Testing Scope
 
-## Scope of Testing
+The following functional modules were covered:
 
-| Module | Testing Coverage |
-|---|---|
-| Login | Valid and invalid login, empty fields |
-| Products | Product display, details and sorting |
-| Shopping Cart | Add, remove and cart count |
-| Checkout | Customer details and validation |
-| Order | Order summary and confirmation |
-| Regression | Revalidation of critical workflows |
+1. Login and Authentication
+2. Product Listing
+3. Shopping Cart
+4. Checkout
+5. Order Overview
+6. Order Confirmation
 
-## Testing Types
-- Functional Testing
-- Positive and Negative Testing
-- UI Testing
-- Boundary Value Analysis
-- Equivalence Partitioning
-- End-to-End Testing
-- Smoke Testing
-- Regression Testing
-- Exploratory Testing
+Test Execution Summary
 
-## Project Deliverables
-- Test Plan
-- Test Scenarios
-- Detailed Test Cases
-- Test Execution Report
-- Defect Reports
-- Regression Checklist
-- Test Summary Report
+Module| Test Cases| Passed| Failed
+Login| 7| 7| 0
+Products| 6| 6| 0
+Cart| 7| 7| 0
+Checkout| 7| 7| 0
+Order Overview| 4| 4| 0
+Order Confirmation| 3| 3| 0
+Total| 34| 34| 0
 
-## Tools
-- Google Chrome / Microsoft Edge
+Execution Pass Rate: 100%
+
+Testing Deliverables
+
+Document| Description
+"Test Plan" (test-plan.md)| Testing objectives, scope and approach
+"Test Scenarios" (test-scenarios.md)| High-level functional test scenarios
+"Test Cases" (test-cases.md)| Detailed test cases with steps and expected results
+"Execution Report" (test-execution-report.md)| Test execution results
+"RTM" (requirement-traceability-matrix.md)| Requirement-to-test-case mapping
+"Test Summary Report" (test-summary-report.md)| Overall testing outcome and conclusion
+
+Testing Activities
+
+- Requirement analysis
+- Test scenario preparation
+- Test case design
+- Positive and negative testing
+- Functional testing
+- End-to-end workflow validation
+- Test execution and result documentation
+- Requirement traceability
+- Test reporting
+
+Tools and Technologies
+
+- Manual Testing
 - GitHub
-- Markdown / CSV
-- Browser Developer Tools
+- Markdown
+- Web Browser
+- SauceDemo
 
-## Project Status
-In Progress - Test documentation and execution will be updated as the project progresses.
+Key Learnings
 
-## Important Note
-This is an independent practice project using a public demo application. Test results and defects will be documented only after actual execution and verification.
+- Understanding end-to-end eCommerce workflows.
+- Designing positive and negative test scenarios.
+- Validating cart and checkout functionality.
+- Preparing professional QA documentation.
+- Maintaining requirement traceability.
+- Reporting test execution metrics.
+
+Future Enhancements
+
+- API Testing using Postman
+- UI Automation using Playwright
+- Cross-browser testing
+- Regression testing
+- Performance testing
+
+Author
+
+Kishankumar Kulkarni
+
+QA Engineer | Manual, API & Automation Testing
+
+"LinkedIn Profile" (https://www.linkedin.com/in/kishankumar-kulkarni)
+
+---
+
+This is a demonstration testing project using SauceDemo. Execution results represent the test cases performed within the defined scope and environment.
