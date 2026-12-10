@@ -85,6 +85,37 @@ Future Enhancements
 - Regression testing
 - Performance testing
 
+## API Testing & Automation
+
+**Application:** DummyJSON  
+**Tool:** Postman Web  
+**Environment:** Cloud Agent
+
+### API Automation Coverage
+- GET Product Details
+- GET Product Search
+- GET Cart
+- POST Create Cart
+- PUT Update Cart
+- PATCH Update Cart
+- DELETE Cart
+- Authentication and token validation
+- Negative API testing
+- Automated response assertions
+
+### API Deliverables
+
+| Deliverable | File |
+|---|---|
+| API Automation Execution Report | [View Report](api-automation-execution-report.md) |
+| Postman Collection | [View Collection](YOUR_EXPORTED_JSON_FILENAME.json) |
+
+### Automation Highlights
+- 13 automated request configurations
+- 65 individually confirmed passing assertions
+- Positive and negative API scenarios
+- Token handling using Postman collection variables
+
 Author
 
 Kishankumar Kulkarni
