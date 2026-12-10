@@ -114,7 +114,48 @@ Future Enhancements
 - 13 automated request configurations
 - 65 individually confirmed passing assertions
 - Positive and negative API scenarios
-- Token handling using Postman collection variables
+- Token handling using Postman collection variables.
+
+Project Highlights
+
+This project demonstrates practical QA engineering skills through manual eCommerce testing and API automation.
+
+Manual Testing
+
+- 34 UI test cases executed.
+- Login, product listing, cart and checkout workflows covered.
+- Test plan, scenarios, test cases and execution reports documented.
+- Requirement Traceability Matrix prepared.
+- Test summary report completed.
+
+API Testing & Automation
+
+- 24 functional and negative API scenarios documented and tested.
+- 13 automated request configurations created in Postman.
+- 65 individually confirmed passing assertions.
+- Positive, negative and authentication scenarios covered.
+- Postman collection exported and committed to GitHub.
+- Collection variables used for authentication token handling.
+
+Tools and Technologies
+
+- Postman Web
+- DummyJSON REST API
+- GitHub
+- GitHub Pages
+- Markdown documentation
+
+Key QA Skills Demonstrated
+
+- Manual functional testing
+- API testing
+- Positive and negative testing
+- Test case design
+- Requirement Traceability
+- Defect and validation gap reporting
+- Postman automation
+- Test execution and reporting
+- GitHub version control
 
 Author
 
