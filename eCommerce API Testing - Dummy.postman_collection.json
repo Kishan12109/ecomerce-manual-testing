@@ -1,0 +1,447 @@
+{
+  "info": {
+    "_postman_id": "22cc6bc3-cad7-46f7-82db-af674f431db8",
+    "name": "eCommerce API Testing - Dummy",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20164077"
+  },
+  "item": [
+    {
+      "name": "getproducts",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              " });",
+              "",
+              " pm.test(\"Response time is below 2000ms\", function () {",
+              "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+              "});",
+              "",
+              "pm.test(\"Product ID is 1\", function () {",
+              "    const response = pm.response.json();",
+              "    pm.expect(response.id).to.eql(1);",
+              "});",
+              "",
+              "pm.test(\"Product title is present\", function () {",
+              "    const response = pm.response.json();",
+              "    pm.expect(response.title).to.be.a(\"string\").and.not.empty;",
+              "});",
+              "",
+              "pm.test(\"Product price is numeric\", function () {",
+              "     const response = pm.response.json();",
+              "    pm.expect(response.price).to.be.a(\"number\");",
+              " });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://dummyjson.com/products/1",
+          "protocol": "https",
+          "host": [
+            "dummyjson",
+            "com"
+          ],
+          "path": [
+            "products",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "searchProducts",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "",
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "    });",
+              "",
+              "    pm.test(\"Response contains products array\", function () {",
+              "        const response = pm.response.json();",
+              "            pm.expect(response.products).to.be.an(\"array\");",
+              "            });",
+              "",
+              "            pm.test(\"Search returns matching products\", function () {",
+              "                const response = pm.response.json();",
+              "                    pm.expect(response.total).to.be.above(0);",
+              "                        pm.expect(response.products.length).to.be.above(0);",
+              "                        });",
+              "",
+              "                        pm.test(\"Product titles are available\", function () {",
+              "                            const response = pm.response.json();",
+              "",
+              "                                response.products.forEach(function(product) {",
+              "                                        pm.expect(product.title).to.be.a(\"string\").and.not.empty;",
+              "                                            });",
+              "                                            });",
+              "",
+              "                                            pm.test(\"Total count is numeric\", function () {",
+              "                                                const response = pm.response.json();",
+              "                                                    pm.expect(response.total).to.be.a(\"number\");",
+              "                                                    });",
+              "                                                    "
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "retriveCart",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "",
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "    });",
+              "",
+              "    const response = pm.response.json();",
+              "",
+              "    pm.test(\"Cart ID is 1\", function () {",
+              "        pm.expect(response.id).to.eql(1);",
+              "        });",
+              "",
+              "        pm.test(\"User ID is present\", function () {",
+              "            pm.expect(response.userId).to.be.a(\"number\");",
+              "            });",
+              "",
+              "            pm.test(\"Products array is not empty\", function () {",
+              "                pm.expect(response.products).to.be.an(\"array\").that.is.not.empty;",
+              "                });",
+              "",
+              "                pm.test(\"Product quantities are positive\", function () {",
+              "                    response.products.forEach(function(product) {",
+              "                            pm.expect(product.quantity).to.be.above(0);",
+              "                                });",
+              "                                });",
+              "                                "
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addCart",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "",
+              "pm.test(\"Status code is 201\", function () {",
+              "    pm.response.to.have.status(201);",
+              "    });",
+              "",
+              "    const response = pm.response.json();",
+              "",
+              "    pm.test(\"Cart ID is present\", function () {",
+              "        pm.expect(response.id).to.be.a(\"number\");",
+              "        });",
+              "",
+              "        pm.test(\"User ID is correct\", function () {",
+              "            pm.expect(response.userId).to.eql(1);",
+              "            });",
+              "",
+              "            pm.test(\"Products array is present\", function () {",
+              "                pm.expect(response.products).to.be.an(\"array\").that.is.not.empty;",
+              "                });",
+              "",
+              "                pm.test(\"Product quantity is correct\", function () {",
+              "                    pm.expect(response.products[0].quantity).to.eql(2);",
+              "                    });",
+              "                    "
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"userId\": 1,\r\n  \"products\": [\r\n    {\r\n      \"id\": 1,\r\n      \"quantity\": 2\r\n    }\r\n  ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://dummyjson.com/carts/add",
+          "protocol": "https",
+          "host": [
+            "dummyjson",
+            "com"
+          ],
+          "path": [
+            "carts",
+            "add"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateCart",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              ""
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"userId\": 1,\r\n    \"products\": [\r\n        {\r\n            \"id\": 1,\r\n            \"quantity\": 3\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://dummyjson.com/carts/1",
+          "protocol": "https",
+          "host": [
+            "dummyjson",
+            "com"
+          ],
+          "path": [
+            "carts",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "patchCart",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "        pm.response.to.have.status(200);",
+              "        });",
+              "",
+              "        const response = pm.response.json();",
+              "",
+              "        pm.test(\"Cart ID is correct\", function () {",
+              "            pm.expect(response.id).to.eql(1);",
+              "            });",
+              "",
+              "            pm.test(\"User ID is correct\", function () {",
+              "                pm.expect(response.userId).to.eql(1);",
+              "                });",
+              "",
+              "                pm.test(\"Products array is present\", function () {",
+              "                    pm.expect(response.products).to.be.an(\"array\").that.is.not.empty;",
+              "                    });",
+              "",
+              "                    pm.test(\"Updated product quantity is correct\", function () {",
+              "                        pm.expect(response.products[0].quantity).to.eql(4);",
+              "                        });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteCart",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "        pm.response.to.have.status(200);",
+              "        });",
+              "",
+              "        const response = pm.response.json();",
+              "",
+              "        pm.test(\"Cart ID is correct\", function () {",
+              "            pm.expect(response.id).to.eql(1);",
+              "            });",
+              "",
+              "            pm.test(\"Deletion status is true\", function () {",
+              "                pm.expect(response.isDeleted).to.eql(true);",
+              "                });",
+              "",
+              "                pm.test(\"Deleted timestamp is present\", function () {",
+              "                    pm.expect(response.deletedOn).to.exist;",
+              "                    });",
+              "",
+              "                    pm.test(\"Response contains cart details\", function () {",
+              "                        pm.expect(response).to.have.property(\"products\");",
+              "                        });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Auth",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 400\", function () {",
+              "        pm.response.to.have.status(400);",
+              "        });",
+              "",
+              "        const response = pm.response.json();",
+              "",
+              "        pm.test(\"Error message is present\", function () {",
+              "            pm.expect(response.message).to.be.a(\"string\").and.not.empty;",
+              "            });",
+              "",
+              "            pm.test(\"Access token is not returned\", function () {",
+              "                pm.expect(response.accessToken).to.be.undefined;",
+              "                });",
+              "",
+              "                pm.test(\"Refresh token is not returned\", function () {",
+              "                    pm.expect(response.refreshToken).to.be.undefined;",
+              "                    });",
+              "",
+              "                    pm.test(\"Login is rejected\", function () {",
+              "                        pm.expect(response.message.toLowerCase()).to.include(\"invalid\");",
+              "                        });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "        pm.response.to.have.status(200);",
+              "        });",
+              "",
+              "        const response = pm.response.json();",
+              "",
+              "        pm.test(\"Access token is present\", function () {",
+              "            pm.expect(response.accessToken).to.be.a(\"string\").and.not.empty;",
+              "            });",
+              "",
+              "            pm.test(\"Refresh token is present\", function () {",
+              "                pm.expect(response.refreshToken).to.be.a(\"string\").and.not.empty;",
+              "                });",
+              "",
+              "                pm.test(\"Username is correct\", function () {",
+              "                    pm.expect(response.username).to.eql(\"emilys\");",
+              "                    });",
+              "",
+              "                    pm.test(\"User ID is present\", function () {",
+              "                        pm.expect(response.id).to.be.a(\"number\");",
+              "                        });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ]
+}
