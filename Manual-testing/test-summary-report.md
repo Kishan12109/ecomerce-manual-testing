@@ -2,14 +2,15 @@ Test Summary Report – SauceDemo
 
 1. Project Overview
 
-Field| Details
-Project| eCommerce Manual Testing
-Application| SauceDemo
-Testing Type| Manual Functional Testing
-Test Environment| Web Browser
-Total Requirements| 6
-Total Test Cases| 34
-Execution Status| Completed
+| Field | Details |
+|---------|---------|
+| Project | eCommerce Manual Testing |
+| Application | SauceDemo |
+| Testing Type | Manual Functional Testing |
+| Test Environment | Web Browser |
+| Total Requirements | 6 |
+| Total Test Cases | 34 |
+| Execution Status | Completed |
 
 2. Testing Objectives
 
@@ -54,26 +55,27 @@ The testing process included:
 
 5. Execution Summary
 
-Module| Total| Passed| Failed
-Login| 7| 7| 0
-Products| 6| 6| 0
-Cart| 7| 7| 0
-Checkout| 7| 7| 0
-Order Overview| 4| 4| 0
-Order Confirmation| 3| 3| 0
-Total| 34| 34| 0
+| Module | Total | Passed | Failed |
+|---------|-------|--------|--------|
+| Login | 7 | 7 | 0 |
+| Products | 6 | 6 | 0 |
+| Cart | 7 | 7 | 0 |
+| Checkout | 7 | 7 | 0 |
+| Order Overview | 4 | 4 | 0 |
+| Order Confirmation | 3 | 3 | 0 |
+| **Total** | **34** | **34** | **0** |
 
-Execution Pass Rate: 100%
+Execution Pass Rate: **100%**
 
 6. Defect Summary
 
-Defect Category| Count
-Critical| 0
-High| 0
-Medium| 0
-Low| 0
-Total Reported| 0
-
+| Defect Category | Count |
+|----------------|-------|
+| Critical | 0 |
+| High | 0 |
+| Medium | 0 |
+| Low | 0 |
+| **Total Reported** | **0** |
 No defects were reported during the recorded test execution.
 
 7. Requirement Coverage
