@@ -1,24 +1,27 @@
 eCommerce API – Defect Report
 
-1. Project Information
+1. # Project Information
 
-Field| Details
-Project| eCommerce API Testing
-Application| DummyJSON
-Testing Tool| Postman Web
-Testing Type| API Negative Testing
-Environment| Public Demo API
-Module| Shopping Cart
+| Field | Details |
+|--------|---------|
+| Project | eCommerce API Testing |
+| Application | DummyJSON |
+| Testing Tool | Postman Web |
+| Testing Type | API Negative Testing |
+| Environment | Public Demo API |
+| Module | Shopping Cart |
 
 2. Defect Summary
 
 During negative API testing, four cart input validation gaps were identified.
 
-Defect ID| Scenario| Actual Result| Suggested Severity
-API-BUG-001| Missing userId| HTTP 201; cart created without userId| Medium
-API-BUG-002| Zero product quantity| HTTP 201; request accepted| Medium
-API-BUG-003| Negative product quantity| HTTP 201; request accepted| Medium
-API-BUG-004| Invalid product ID| HTTP 201; cart response returned| Medium
+| Defect ID | Scenario | Actual Result | Suggested Severity |
+|-----------|------------|---------------|-------------------|
+| API-BUG-001 | Missing userId | HTTP 201; cart created without userId | Medium |
+| API-BUG-002 | Zero product quantity | HTTP 201; request accepted | Medium |
+| API-BUG-003 | Negative product quantity | HTTP 201; request accepted | Medium |
+| API-BUG-004 | Invalid product ID | HTTP 201; cart response returned | Medium |
+
 
 Important: These are observed validation gaps against a demo API. Severity is provisional and would depend on production business requirements and impact.
 
