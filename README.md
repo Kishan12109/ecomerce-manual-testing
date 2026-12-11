@@ -110,7 +110,7 @@ Future Enhancements
 | Deliverable | File |
 |---|---|
 | API Automation Execution Report | [View Report](API-Testing/api-automation-execution-report.md) |
-| Postman Collection | [View Collection](eCommerce API Testing - Dummy.postman_collection.json) |
+| Postman Collection | [View Collection](eCommerce API Testing - Dummy.postman_collection) |
 | API Defect Report | [View Report](API-Testing/api-defect-report.md) |
 | Test Data and Environment Documentation | [View Document](Manual-testing/test-data-and-environment.md) |
 | QA Project Closure Report | [View Report](qa-project-closure-report.md) |
