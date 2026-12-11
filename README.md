@@ -25,16 +25,17 @@ The following functional modules were covered:
 5. Order Overview
 6. Order Confirmation
 
-Test Execution Summary
+## Test Execution Summary
 
-Module| Test Cases| Passed| Failed
-Login| 7| 7| 0
-Products| 6| 6| 0
-Cart| 7| 7| 0
-Checkout| 7| 7| 0
-Order Overview| 4| 4| 0
-Order Confirmation| 3| 3| 0
-Total| 34| 34| 0
+| Module | Test Cases | Passed | Failed |
+|---------|------------|---------|---------|
+| Login | 7 | 7 | 0 |
+| Products | 6 | 6 | 0 |
+| Cart | 7 | 7 | 0 |
+| Checkout | 7 | 7 | 0 |
+| Order Overview | 4 | 4 | 0 |
+| Order Confirmation | 3 | 3 | 0 |
+| **Total** | **34** | **34** | **0** |
 
 Execution Pass Rate: 100%
 
@@ -109,9 +110,9 @@ Future Enhancements
 | Deliverable | File |
 |---|---|
 | API Automation Execution Report | [View Report](API-Testing/api-automation-execution-report.md) |
-| Postman Collection | [View Collection](YOUR_EXPORTED_JSON_FILENAME.json) |
-| API Defect Report | [View Report](api-defect-report.md) |
-| Test Data and Environment Documentation | [View Document](test-data-and-environment.md) |
+| Postman Collection | [View Collection](eCommerce API Testing - Dummy.postman_collection.json) |
+| API Defect Report | [View Report](API-Testing/api-defect-report.md) |
+| Test Data and Environment Documentation | [View Document](Manual-testing/test-data-and-environment.md) |
 | QA Project Closure Report | [View Report](qa-project-closure-report.md) |
 
 ### Automation Highlights
