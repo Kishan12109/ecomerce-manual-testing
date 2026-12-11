@@ -2,14 +2,15 @@ eCommerce QA Project – Closure Report
 
 1. Project Overview
 
-Field| Details
-Project| eCommerce Website Manual and API Testing
-UI Application| SauceDemo
-API Application| DummyJSON
-UI Testing| Manual Functional Testing
-API Testing| Functional and Negative Testing
-API Automation| Postman Web
-Version Control| GitHub
+| Field | Details |
+|---------|---------|
+| Project | eCommerce Website Manual and API Testing |
+| UI Application | SauceDemo |
+| API Application | DummyJSON |
+| UI Testing | Manual Functional Testing |
+| API Testing | Functional and Negative Testing |
+| API Automation | Postman Web |
+| Version Control | GitHub |
 
 2. Project Objectives
 
@@ -25,14 +26,15 @@ Version Control| GitHub
 
 The following UI modules were tested:
 
-Module| Test Cases
-Login| 7
-Products| 6
-Cart| 7
-Checkout| 7
-Order Overview| 4
-Order Confirmation| 3
-Total| 34
+| Module | Test Cases |
+|---------|-----------|
+| Login | 7 |
+| Products | 6 |
+| Cart | 7 |
+| Checkout | 7 |
+| Order Overview | 4 |
+| Order Confirmation | 3 |
+| **Total** | **34** |
 
 Reported execution result: 34 passed, 0 failed.
 
@@ -83,13 +85,14 @@ They are demo API validation gaps, not confirmed defects in a production eCommer
 
 7. Tools and Technologies
 
-Tool| Purpose
-SauceDemo| UI functional testing
-DummyJSON| REST API testing
-Postman Web| API execution and automation
-Postman Cloud Agent| Cloud-based API execution
-GitHub| Test documentation and version control
-Markdown| Test documentation
+| Tool | Purpose |
+|---------|---------|
+| SauceDemo | UI Functional Testing |
+| DummyJSON | REST API Testing |
+| Postman Web | API Execution and Automation |
+| Postman Cloud Agent | Cloud-Based API Execution |
+| GitHub | Test Documentation and Version Control |
+| Markdown | Test Documentation |
 
 8. Project Deliverables
 
