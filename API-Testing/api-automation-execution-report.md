@@ -2,13 +2,14 @@ API Automation Execution Report
 
 1. Project Information
 
-Field| Details
-Project| eCommerce API Testing
-Application| DummyJSON
-Tool| Postman Web
-Testing Type| API Functional and Automation Testing
-Execution Environment| Postman Cloud Agent
-Test Cases| API-025 to API-037
+| Field | Details |
+|--------|---------|
+| Project | eCommerce API Testing |
+| Application | DummyJSON |
+| Tool | Postman Web |
+| Testing Type | API Functional and Automation Testing |
+| Execution Environment | Postman Cloud Agent |
+| Test Cases | API-025 to API-030 |
 
 2. Automation Coverage
 
