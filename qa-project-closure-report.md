@@ -53,10 +53,11 @@ A total of 24 functional and negative API scenarios were documented.
 
 5. API Automation Summary
 
-Metric| Result
-Automated request configurations| 13
-Individually confirmed assertions passed| 65
-Individually confirmed assertions failed| 0
+| Metric | Result |
+|---------|--------|
+| Automated Request Configurations | 13 |
+| Individually Confirmed Assertions Passed | 65 |
+| Individually Confirmed Assertions Failed | 0 |
 
 Automation coverage includes:
 
