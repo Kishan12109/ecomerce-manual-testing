@@ -1,26 +1,33 @@
 eCommerce Website – Detailed Test Cases
 
-Application: SauceDemo (Swag Labs)
-URL: https://www.saucedemo.com/
-Testing Type: Manual Testing
-Test Case Count: 34
-Document Status: In Progress
+| Field | Details |
+|---------|---------|
+| Application | SauceDemo (Swag Labs) |
+| URL | https://www.saucedemo.com/ |
+| Testing Type | Manual Testing |
+| Test Case Count | 34 |
+| Document Status | In Progress |
+
 
 ---
 
 Test Execution Guidelines
 
-Status| Description
-Not Run| Test case not yet executed
-Pass| Actual result matches expected result
-Fail| Actual result differs from expected result
-Blocked| Testing cannot proceed due to an issue
-Not Applicable| Test case is not applicable
+| Status | Description |
+|---------|-------------|
+| Not Run | Test case not yet executed |
+| Pass | Actual result matches expected result |
+| Fail | Actual result differs from expected result |
+| Blocked | Testing cannot proceed due to an issue |
+| Not Applicable | Test case is not applicable |
 
 Test credentials
 
-- Username: "standard_user"
-- Password: "secret_sauce"
+| Field | Value |
+|---------|---------|
+| Username | `standard_user` |
+| Password | `secret_sauce` |
+
 
 General precondition: Application is accessible and the browser is ready.
 
