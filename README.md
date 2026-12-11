@@ -108,7 +108,7 @@ Future Enhancements
 
 | Deliverable | File |
 |---|---|
-| API Automation Execution Report | [View Report](api-automation-execution-report.md) |
+| API Automation Execution Report | [View Report](API-Testing/api-automation-execution-report.md) |
 | Postman Collection | [View Collection](YOUR_EXPORTED_JSON_FILENAME.json) |
 | API Defect Report | [View Report](api-defect-report.md) |
 | Test Data and Environment Documentation | [View Document](test-data-and-environment.md) |
